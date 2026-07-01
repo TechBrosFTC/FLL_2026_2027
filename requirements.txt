@@ -4,5 +4,4 @@ numpy
 plotly
 requests
 python-dotenv
-starlette<0.41
 streamlit-autorefresh
